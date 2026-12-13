@@ -1,4 +1,3 @@
-
 # Разработка веб-сайта для аренды автомобилей
 
 **Статус:** В разработке  
@@ -43,25 +42,59 @@
 
 Дизайн пользовательского интерфейса создан в Figma.
 
-**[Открыть макет в Figma](https://www.figma.com/)**
+**[Открыть макет в Figma](https://www.figma.com/design/3R2GsLJJdsLwSvujAWU5KA/CarSharing?m=auto&t=j3aoEL4QqwI6lSic-6)**
 
 Основные экраны:
 - Главная страница
-- Страница авторизации
-- Личный кабинет
-- ...
+- Интерактивная карта и каталог автомобилей
+- Карточка автомобиля и оформление бронирования
+- Регистрация, вход и восстановление доступа
+- Личный кабинет клиента
+- Кабинет менеджера
+- Панель администратора
+- Страница «О нас»
   
+<details>
+<summary><b>Посмотреть превью макетов</b></summary>
+
 **Главная страница:**
-![Главная страница](docs/images/main-page.png)
+
+<img width="1215" height="731" alt="home-page" src="https://github.com/user-attachments/assets/65183bc9-cce5-485c-9e7e-48aedc8a7144" />
+
+**Интерактивная карта автомобилей:**
+
+<img width="1152" height="662" alt="image" src="https://github.com/user-attachments/assets/d3e7037e-d9ad-4b1d-a195-76ee3ba546b2" />
+
+**Каталог автомобилей:**
+
+<img width="1046" height="631" alt="image" src="https://github.com/user-attachments/assets/338c055b-43df-446a-97ed-02b1d639f778" />
+
+**Личный кабинет клиента:**
+
+<img width="1226" height="734" alt="image" src="https://github.com/user-attachments/assets/aa3d59e5-6522-44c0-9717-8fd90c694c31" />
+
+**Кабинет менеджера:**
+
+<img width="1227" height="738" alt="image" src="https://github.com/user-attachments/assets/91a76b2a-9c21-48cf-9e17-70598540e597" />
+
+**Панель администратора:**
+
+<img width="1226" height="737" alt="image" src="https://github.com/user-attachments/assets/d7d642c0-32e7-4320-9fd3-1863d6229af5" />
+
+</details>
 
 ## 5. База данных
 
-**СУБД:** PostgreSQL
+**СУБД:** Microsoft SQL Server
 
 В базе данных используются следующие сущности:
-- Пользователи
-- Категории
-- Заказы
+- **Роли (`Roles`)**
+- **Пользователи (`Users`)**
+- **Водительские удостоверения (`DriverLicenses`)**
+- **Автомобили (`Cars`)**
+- **Аренды (`Rentals`)**
+- **Журнал обслуживания (`CarIncidents`)**
+- **Системный журнал (`AuditLogs`)**
 
 **Документация:**
 - [Описание базы данных](docs/database.md)
