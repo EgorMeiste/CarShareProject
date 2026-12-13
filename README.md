@@ -109,7 +109,7 @@ project/
 │   └── schema.sql            # SQL-скрипты
 ├── docs/                     # Документация
 │   ├── database.md           # Описание БД
-│   └── er-diagram.md        # Схема БД
+│   └── er-diagram.md         # Схема БД
 └── README.md                 # Описание проекта и макеты интерфейса
 ```
 
